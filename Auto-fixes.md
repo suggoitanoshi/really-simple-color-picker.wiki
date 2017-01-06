@@ -4,7 +4,7 @@
 ##coala-ci-patches branch  
 [sans-whitespace.diff](https://github.com/Ryanz12/really-simple-color-picker/blob/coala-ci-patches/sans-whitespace.diff) [with-whitespace.diff](https://github.com/Ryanz12/really-simple-color-picker/blob/coala-ci-patches/with-whitespace.diff)
 
-Some problems were not autofixed, with error  
+Some problems were having error    
 `Selected default action 'ShowPatchAction' for bear 'CSSLintBear'/'InvalidLinkBear'/'LineLengthBear'/'HTMLLintBear'/'JSHintBear' is not applicable. Action not applied`  
 I'm not sure why, so in the meantime I'll leave it there.
 
