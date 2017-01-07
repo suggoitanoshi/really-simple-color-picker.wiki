@@ -288,3 +288,38 @@ Below is a portion to the errors, which is very long
 
 
 For autofixed problem, there is filename which were renamed to follow snake naming-convention. JSON is fixed by sorting keys and following indentation. There is also many links that points to 404 pages, so that gets autofixed too. Some links are also redirected to https, so that's fixed. Then, for css errors, there are rules that's not ordered alphabetically, selectors that are overqualified, `!important` usages, then markdowns are fixed to "comply to the set style". Lastly, lines that are longer than allowed.
+
+# Manual lint removal results
+
+https://travis-ci.org/Ryanz12/really-simple-color-picker/builds/189812632
+
+Diff links  
+https://github.com/Ryanz12/really-simple-color-picker/commit/1bed7c695e0f26dffbc91c6c456f4f5af5cb8752
+https://github.com/Ryanz12/really-simple-color-picker/commit/bcdfc6ce5bb90a7b5c9d8ef29db8aacb8fea2675
+https://github.com/Ryanz12/really-simple-color-picker/commit/b5cd94a63edb5402cabe987a26091086fd2ff6ce
+
+Status: Red
+
+## File types
+
+Which file types did you succeed to lint (clean)? .html, .js, .md, .json
+
+Which file types still have errors? .css
+
+Which bears still report errors? CSSLintBear
+
+## Analysis
+
+CSSLintBear says that "using width/height/padding with border can sometimes make elements larger than you expect". I believe this is only a reminder, but there is no settings to disable this message.
+
+## Error log
+```
+css/colorPicker.css
+
+|   3| ••border:•1px•solid•#ccc;
+
+|    | [NORMAL] CSSLintBear:
+
+|    | Using height with border can sometimes make elements larger than you expect. (box-model)
+```
+and other similar errors that refers to box-model
